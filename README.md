@@ -1,1 +1,1 @@
-# my-vibe-project
+# m-vibe-project
